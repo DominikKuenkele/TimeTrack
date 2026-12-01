@@ -1,4 +1,4 @@
 # The database of the e2e stack (compose.e2e.yaml) and the test slot: the dev setup mounts the schema, a remote docker daemon can't
-FROM postgres:latest@sha256:766ddae4967301b9802b341bb596905f11dd5c558149690a7a4d80c2f61bbcf9
+FROM postgres:latest@sha256:4ea94de574c17f0372722806c949757050fbb1cd7648410fe45d6bba275cc00e
 
 COPY init_database.sql /docker-entrypoint-initdb.d/
