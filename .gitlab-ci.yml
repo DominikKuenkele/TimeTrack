@@ -50,6 +50,8 @@ check:
 e2e:
   extends: [.on_mr_or_main, .docker]
   stage: check
+  # Parallel pipelines share the daemon, and with it the project and container names
+  resource_group: timetrack-e2e
   variables:
     E2E_COMPOSE: docker compose -p timetrack-e2e -f compose.yaml -f compose.e2e.yaml
   script:
